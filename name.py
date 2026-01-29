@@ -1,4 +1,5 @@
-a = int(input())
-b = int(input())
-res = a + b
-print(f"сумма {a} и {b} равна {res}")
+x = int(input())
+if x >= 10 and x <= 20:
+    print("в диапазоне")
+else:
+    print("нет")
