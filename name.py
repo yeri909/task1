@@ -1,6 +1,7 @@
-x1 = int(input())
-x2 = int(input())
-if x1 > x2:
-    print(x1)
-else:
-    print(x2)
+x = int(input())
+if x > 0:
+    print("плюс")
+if x == 0:
+    print("ноль")
+if x < 0:
+    print("минус")
