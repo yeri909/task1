@@ -1,4 +1,6 @@
-w = input()
-N = int(input())
-for i in range(N):
-    print(w, end=" ")
+x1 = int(input())
+x2 = int(input())
+if x1 > x2:
+    print(x1)
+else:
+    print(x2)
