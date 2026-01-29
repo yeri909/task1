@@ -1,4 +1,4 @@
-n = 1
-while n <= 5:
-    print(n, end=" ")
-    n += 1
+a = int(input())
+b = int(input())
+res = a + b
+print(f"сумма {a} и {b} равна {res}")
