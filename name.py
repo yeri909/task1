@@ -1,3 +1,2 @@
-n = int(input())
-if not n:
-    print("это ноль")
+for i in range(1, 11):
+    print(i*2, end=" ")
