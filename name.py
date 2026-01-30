@@ -1,5 +1,4 @@
-t = input()
-if t == "":
-    print("пусто")
-else:
-    print("текст есть")
+a = int(input())
+b = int(input())
+if a > 0 and b > 0:
+    print(a*b)
