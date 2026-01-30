@@ -1,3 +1,4 @@
-w = input()
-if "а" in w:
-    print("найдена")
+while True:
+    t = input()
+    if t == "стоп":
+        break
