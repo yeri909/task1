@@ -1,5 +1,3 @@
-d = input()
-if d == "суббота" or "воскресенье":
-    print("выходной")
-else:
-    print("работа")
+n = int(input())
+if n % 3 == 0:
+    print("да")
